@@ -1,6 +1,6 @@
 ## PATRONES CREACIONALES
 
-### SINGLETON
+### [SINGLETON](#singleton)
 Patrón de **diseño creacional** que nos permite asegurarnos de que una clase tenga una única instancia, a la vez que proporciona un punto de acceso global a dicha instancia.
 
 La solución tiene dos pasos a seguir comunes:
@@ -8,7 +8,7 @@ La solución tiene dos pasos a seguir comunes:
 * Crear un método de creación estático que actúe como constructor.
 > Tras bambalinas, este método invoca al constructor privado para crear un objeto y lo guarda en un campo estático. Las siguientes llamadas a este método devuelven el objeto almacenado en caché.
 
-### FACTORY METHOD
+### [FACTORY METHOD](#factory-method)
 Patrón de **diseño creacional** que proporciona una interfaz para crear objetos en una superclase, mientras permite a las subclases alterar el tipo de objetos que se crearán.
 Dicho de otro modo, se trata de definir una *interface* para crear un objeto, dejando a las subclases decidir de que tipo de clase se realizará la instancia en tiempo de ejecución.
 
@@ -16,7 +16,7 @@ La solución sugiere que, en lugar de llamar al operador `new` (reducir su uso) 
 
 ![Factory](https://github.com/raca1487/Desing_Patterns/wiki/img/factory_pattern.PNG)
 
-### ABSTRACT FACTORY
+### [ABSTRACT FACTORY](#abstract-factory)
 Patrón de **diseño creacional** que nos permite producir familias de objetos relacionados sin especificar sus clases concretas.
 Funcionan en torno a una superfábrica que crea otras fábricas.
 
